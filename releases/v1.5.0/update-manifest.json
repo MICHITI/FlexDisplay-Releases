@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "appId":  "com.jcm.flexdisplay",
+    "version":  "1.5.0",
+    "sequence":  19,
+    "channel":  "stable",
+    "releaseDateUtc":  "2026-12-08T04:30:31Z",
+    "expiresAtUtc":  "2027-12-08T04:30:31Z",
+    "keyId":  "fxd-upd-2026-v1",
+    "windows":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.5.0/FlexDisplay-Setup.exe",
+                    "sha256":  "C069551199C4085390B897DF5909D6AA2722AE494C40E715516CBCF02F4BFF90",
+                    "sizeBytes":  147080570,
+                    "buildNumber":  140,
+                    "minOsVersion":  "10.0.17763.0",
+                    "architectures":  [
+                                          "x64"
+                                      ],
+                    "authenticodeSigned":  false,
+                    "expectedPublisherThumbprint":  null
+                },
+    "android":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.5.0/FlexDisplay.apk",
+                    "sha256":  "68A9C27C67A6E8293706BD4BA82F916E402A806537931186E21EF4061668C3B6",
+                    "sizeBytes":  3652854,
+                    "packageId":  "com.jcm.flexdisplay",
+                    "versionCode":  19,
+                    "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
+                    "minSdk":  24,
+                    "architectures":  [
+                                          "arm64-v8a",
+                                          "armeabi-v7a",
+                                          "x86_64"
+                                      ]
+                },
+    "compatibility":  {
+                          "protocolVersion":  2,
+                          "minCompatibleHostVersion":  "1.0.0",
+                          "minCompatibleClientVersion":  "1.0.0",
+                          "requiresPairedUpgrade":  false
+                      },
+    "releaseNotes":  "FlexDisplay v1.5.0 finalizes Virtual Webcam IPC permissions (FrameServer + AppContainer UWP access) and true Webcam Only mode (without activating a virtual monitor), sets Automatic Follow Display speaker routing ON by default for extended displays, adds authenticated Chrome/Edge MV3 Tab Audio Router extension + isolated browser window launcher for two-window Chrome YouTube audio isolation, and refines Android TV / Xstream Box non-touchscreen navigation with hidden camera UI when no camera hardware exists."
+}
