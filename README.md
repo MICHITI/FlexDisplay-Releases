@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="./assets/flexdisplay-logo.png" alt="FlexDisplay Official Logo" width="320" />
 </p>
 
@@ -6,15 +6,15 @@
 
 <p align="center">
   <strong>Extend Your Screen. Expand Your Workspace.</strong><br />
-  Current Version: <strong>v1.5.0</strong> • Windows 10/11 (x64) &amp; Universal Android (Mobile, Tablet, Android TV, Google TV)
+  Current Version: <strong>v1.7.11</strong> • Windows 10/11 (x64) &amp; Universal Android (Mobile, Tablet, Android TV, Google TV)
 </p>
 
 ---
 
 ## Download Installers
 
-- **Download for Windows:** [FlexDisplay-Setup.exe](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.5.0/FlexDisplay-Setup.exe)
-- **Download for Android:** [FlexDisplay.apk](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.5.0/FlexDisplay.apk)
+- **Download for Windows:** [FlexDisplay-Setup.exe](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.7.11/FlexDisplay-Setup.exe)
+- **Download for Android:** [FlexDisplay.apk](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.7.11/FlexDisplay.apk)
 
 ---
 
@@ -48,4 +48,3 @@
 **Developer:** Simanchala Patra (Muniguda, Rayagada, Odisha, India)  
 **License:** Proprietary Closed-Source Freeware  
 **Copyright:** © 2026 Simanchala Patra. All Rights Reserved.
-
