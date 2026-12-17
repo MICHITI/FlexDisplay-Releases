@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "appId":  "com.jcm.flexdisplay",
+    "version":  "1.8.0",
+    "sequence":  36,
+    "channel":  "stable",
+    "releaseDateUtc":  "2026-12-17T07:41:48Z",
+    "expiresAtUtc":  "2027-12-17T07:41:48Z",
+    "keyId":  "fxd-upd-2026-v1",
+    "windows":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.0/FlexDisplay-Setup.exe",
+                    "sha256":  "00901D0E3F77437850DF8431F81612958AA49766E629A28B7EB01886CD664BB0",
+                    "sizeBytes":  153356154,
+                    "buildNumber":  157,
+                    "minOsVersion":  "10.0.17763.0",
+                    "architectures":  [
+                                          "x64"
+                                      ],
+                    "authenticodeSigned":  false,
+                    "expectedPublisherThumbprint":  null
+                },
+    "android":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.0/FlexDisplay.apk",
+                    "sha256":  "674735DD7A9A3EFA5F90FC46D401CFECB076E768CA25B5F43F7839683E2C7A5D",
+                    "sizeBytes":  4145037,
+                    "packageId":  "com.jcm.flexdisplay",
+                    "versionCode":  36,
+                    "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
+                    "minSdk":  24,
+                    "architectures":  [
+                                          "arm64-v8a",
+                                          "armeabi-v7a",
+                                          "x86_64"
+                                      ]
+                },
+    "compatibility":  {
+                          "protocolVersion":  2,
+                          "minCompatibleHostVersion":  "1.0.0",
+                          "minCompatibleClientVersion":  "1.0.0",
+                          "requiresPairedUpgrade":  false
+                      },
+    "releaseNotes":  "FlexDisplay v1.8.0 introduces the Fluent Glass Light UI redesign with left slim navigation, replaces all branding and installer icons with the official Version 2 App Icon Tile, adds Poppins SemiBold wordmark and Segoe UI Variable typography, and adds 6 instant-switch themes (Fluent Light, Midnight Slate, Ocean Blue, Soft Clay, Carbon Dark, and Windows System auto-follow) while preserving all display, audio, dual webcam, auto-start, and offline About features."
+}

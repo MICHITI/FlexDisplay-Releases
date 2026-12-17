@@ -1,12 +1,16 @@
-# FlexDisplay v1.7.12 Release Notes
+# FlexDisplay v1.8.0 Release Notes
 
 **Release Date:** 2026-12-17  
-**Versions:** Windows Host `v1.7.12` (`Build 156`) • Android APK `v1.7.12` (`versionCode 35`)  
+**Versions:** Windows Host `v1.8.0` (`Build 157`) • Android APK `v1.8.0` (`versionCode 36`)  
 **Official Website:** [`https://michiti.github.io/FlexDisplay-Releases/`](https://michiti.github.io/FlexDisplay-Releases/)
 
-## Highlights in v1.7.12
-- **Launch Automatically With Windows (`Updates & Settings -> Advanced Settings`):**
-  - Added the **"Launch FlexDisplay automatically when Windows starts"** setting (`StartWithWindows`) so enabling it opens FlexDisplay automatically whenever you power on and sign into Windows (`HKCU\Software\Microsoft\Windows\CurrentVersion\Run`).
-  - Setup `--update` automatically keeps the Windows startup path aligned with the active installation directory (`Program Files\FlexDisplay\FlexDisplay.exe`), and `--uninstall` cleans it up cleanly.
-- **Modern & Minimal Midnight Slate UI + Auto-Update Ready:**
-  - Carries forward the refined v1.7.11 dark-slate Windows & Android UI, 32-bit/64-bit Dual Virtual Webcams (`FlexDisplay Camera 1 — Front` & `FlexDisplay Camera 2 — Rear`), Automatic Window Recovery, Simple Speaker ON/OFF, and Ed25519-signed updates.
+## Highlights in v1.8.0
+- **Official Version 2 Final Logo & App/Installer Icons:**
+  - Replaced the flat legacy emblem across the Windows header, About screen, tray icon, `.exe` icon, and `FlexDisplay-Setup.exe` installer with the finalized rounded-square **FlexDisplay Version 2 App Icon Tile**.
+- **Fluent Glass Light UI Redesign (`Updates & Settings -> Themes`):**
+  - Left slim navigation rail (Dashboard, Control Center, Devices & Multi-Monitor, Updates & Settings, About) paired with soft frosted-glass cards, rounded teal-blue accents, and uncluttered two-column Dual Virtual Webcam layout.
+  - Added bundled **Poppins SemiBold** wordmark typography and **Segoe UI Variable** (`Segoe UI` fallback) UI fonts.
+- **6 Instant-Switch Themes (`5 Themes + System`):**
+  - **Fluent Light** (default), **Midnight Slate**, **Ocean Blue**, **Soft Clay**, **Carbon Dark**, and **System** (follows Windows `AppsUseLightTheme` dynamically without restart), each with live color preview tiles and persisted preferences.
+- **All Core Features Preserved:**
+  - Wireless Extend/Mirror/Multi/Restore, Automatic Window Recovery, Simple Speaker ON/OFF, 32-bit/64-bit Dual Virtual Webcams (`FlexDisplay Camera 1 — Front` & `FlexDisplay Camera 2 — Rear`), Launch with Windows setting, and Ed25519-signed updates.
