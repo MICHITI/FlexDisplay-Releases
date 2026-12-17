@@ -1,17 +1,17 @@
 {
     "schemaVersion":  1,
     "appId":  "com.jcm.flexdisplay",
-    "version":  "1.7.11",
-    "sequence":  34,
+    "version":  "1.7.12",
+    "sequence":  35,
     "channel":  "stable",
-    "releaseDateUtc":  "2026-12-13T13:43:07Z",
-    "expiresAtUtc":  "2027-12-13T13:43:07Z",
+    "releaseDateUtc":  "2026-12-17T04:49:09Z",
+    "expiresAtUtc":  "2027-12-17T04:49:09Z",
     "keyId":  "fxd-upd-2026-v1",
     "windows":  {
-                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.7.11/FlexDisplay-Setup.exe",
-                    "sha256":  "5A97AB461408670CEDC85AFA2F53B11A9D3DF7DA1ECD3F5C8CB608AE59749E00",
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.7.12/FlexDisplay-Setup.exe",
+                    "sha256":  "AC352C61313E03C3E6BE2BC05624410C08C0028495112DEA60E2FEDDBF399398",
                     "sizeBytes":  152176518,
-                    "buildNumber":  155,
+                    "buildNumber":  156,
                     "minOsVersion":  "10.0.17763.0",
                     "architectures":  [
                                           "x64"
@@ -20,11 +20,11 @@
                     "expectedPublisherThumbprint":  null
                 },
     "android":  {
-                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.7.11/FlexDisplay.apk",
-                    "sha256":  "6C814A5D56A744913811B99FF7F5FA73A802D1F95A7924F778E8EED507C7B8BA",
-                    "sizeBytes":  3759218,
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.7.12/FlexDisplay.apk",
+                    "sha256":  "B21EB1E27F4D8BF21F88637AAA07B97C04FA0CB79341316A639BA0D29A3111A6",
+                    "sizeBytes":  3759221,
                     "packageId":  "com.jcm.flexdisplay",
-                    "versionCode":  34,
+                    "versionCode":  35,
                     "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
                     "minSdk":  24,
                     "architectures":  [
@@ -39,5 +39,5 @@
                           "minCompatibleClientVersion":  "1.0.0",
                           "requiresPairedUpgrade":  false
                       },
-    "releaseNotes":  "FlexDisplay v1.7.11 refreshes both the Windows Desktop Control Center and Android app with a modern, minimal Midnight Slate UI featuring refined card depth, hairline borders, custom dark controls, slim scrollbars, rounded Android TV/Tablet cards, and preserved 32-bit/64-bit Dual Virtual Webcam support."
+    "releaseNotes":  "FlexDisplay v1.7.12 adds a \u0027Launch FlexDisplay automatically when Windows starts\u0027 toggle in Updates \u0026 Settings so the host opens automatically on Windows sign-in, refreshes startup paths seamlessly during updates, and keeps the modern Midnight Slate UI and 32-bit/64-bit Dual Virtual Webcams."
 }
