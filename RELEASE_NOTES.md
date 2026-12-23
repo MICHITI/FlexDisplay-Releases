@@ -1,8 +1,15 @@
-# FlexDisplay v1.9.0 Release Notes
+# FlexDisplay v1.9.1 Release Notes
 
 **Release Date:** 2026-12-23  
-**Versions:** Windows Host `v1.9.0` (`Build 163`) • Android APK `v1.9.0` (`versionCode 42`)  
+**Versions:** Windows Host `v1.9.1` (`Build 164`) • Android APK `v1.9.1` (`versionCode 43`)  
 **Official Website:** [`https://michiti.github.io/FlexDisplay-Releases/`](https://michiti.github.io/FlexDisplay-Releases/)
+
+## Highlights in v1.9.1
+- **Sole-Connected-Device & Live Speaker Switching Audio Fix (`Control Center → Audio`):**
+  - Automatically routes sound to the Tablet Speaker with zero manual pins required whenever only the Tablet Speaker is attached.
+  - Fixes silent audio during `Tablet Speaker Only` switching by removing `ISimpleAudioVolume.SetMute` on tablet-routed sessions (which silenced Windows `VAD\Process_Loopback` upstream) and using hardware endpoint mute where supported.
+  - Eliminates silent packet discard in `perAppIsolationMode`, adds immediate pin-change capture wakeup & Android queue flush on `Separate PC / Monitor Only` switch, and restores stale session mutes cleanly.
+  - Adds a real-time **Live Audio Diagnostic Trail** card showing active connected/default output, capture engine state (`Process Loopback` / `Endpoint Loopback` / errors & HRESULT), Host captured/sent counters, and Android-side live `AudioManager` focus/volume/muted/frames stats.
 
 ## Highlights in v1.9.0
 - **Audio Model & Per-Application Speaker Routing (Control Center → Audio):**

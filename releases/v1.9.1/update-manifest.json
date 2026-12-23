@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "appId":  "com.jcm.flexdisplay",
+    "version":  "1.9.1",
+    "sequence":  43,
+    "channel":  "stable",
+    "releaseDateUtc":  "2026-12-23T13:59:45Z",
+    "expiresAtUtc":  "2027-12-23T13:59:45Z",
+    "keyId":  "fxd-upd-2026-v1",
+    "windows":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.9.1/FlexDisplay-Setup.exe",
+                    "sha256":  "25C8E2E1BBA2E0634542A51D8BF5D68DF4AA73CD67DE27BE595215409046AF7A",
+                    "sizeBytes":  153404282,
+                    "buildNumber":  164,
+                    "minOsVersion":  "10.0.17763.0",
+                    "architectures":  [
+                                          "x64"
+                                      ],
+                    "authenticodeSigned":  false,
+                    "expectedPublisherThumbprint":  null
+                },
+    "android":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.9.1/FlexDisplay.apk",
+                    "sha256":  "6D93EEBBE418464675800F84E8F86BA041587F87D9732FC1EEAF1D75A7849962",
+                    "sizeBytes":  4150832,
+                    "packageId":  "com.jcm.flexdisplay",
+                    "versionCode":  43,
+                    "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
+                    "minSdk":  24,
+                    "architectures":  [
+                                          "arm64-v8a",
+                                          "armeabi-v7a",
+                                          "x86_64"
+                                      ]
+                },
+    "compatibility":  {
+                          "protocolVersion":  2,
+                          "minCompatibleHostVersion":  "1.0.0",
+                          "minCompatibleClientVersion":  "1.0.0",
+                          "requiresPairedUpgrade":  false
+                      },
+    "releaseNotes":  "FlexDisplay v1.9.1 fixes sole-connected-device tablet audio routing, eliminates WASAPI Process Loopback self-silencing caused by ISimpleAudioVolume per-session mute, wakes capture immediately on speaker switching, flushes trailing Android audio on PC-only switch, and adds a live Audio Diagnostic Trail across Windows and Android."
+}
