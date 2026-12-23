@@ -1,17 +1,17 @@
 {
     "schemaVersion":  1,
     "appId":  "com.jcm.flexdisplay",
-    "version":  "1.8.1",
-    "sequence":  37,
+    "version":  "1.8.2",
+    "sequence":  38,
     "channel":  "stable",
-    "releaseDateUtc":  "2026-12-17T08:11:19Z",
-    "expiresAtUtc":  "2027-12-17T08:11:19Z",
+    "releaseDateUtc":  "2026-12-23T08:03:39Z",
+    "expiresAtUtc":  "2027-12-23T08:03:39Z",
     "keyId":  "fxd-upd-2026-v1",
     "windows":  {
-                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.1/FlexDisplay-Setup.exe",
-                    "sha256":  "55C11A8130CAFAEC815D7F4306E1E106935F7D06CCCFDD9FFA5926C3B0216E1E",
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.2/FlexDisplay-Setup.exe",
+                    "sha256":  "4D8180577CE512D2247ED714DA3E5D43BBBB1D9DF4F1C64AB5FA7C070579F01E",
                     "sizeBytes":  153364346,
-                    "buildNumber":  158,
+                    "buildNumber":  159,
                     "minOsVersion":  "10.0.17763.0",
                     "architectures":  [
                                           "x64"
@@ -20,11 +20,11 @@
                     "expectedPublisherThumbprint":  null
                 },
     "android":  {
-                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.1/FlexDisplay.apk",
-                    "sha256":  "B7D1310A634251A1D7C3A7D26E65FA651A0BA34BC1BDB075C5CEC1449A45F661",
-                    "sizeBytes":  4145039,
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.2/FlexDisplay.apk",
+                    "sha256":  "6BA22233F90688CF1D8A00322B81AE98B8FADCCCB065B84F441F4B7F888F5774",
+                    "sizeBytes":  4147148,
                     "packageId":  "com.jcm.flexdisplay",
-                    "versionCode":  37,
+                    "versionCode":  38,
                     "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
                     "minSdk":  24,
                     "architectures":  [
@@ -39,5 +39,5 @@
                           "minCompatibleClientVersion":  "1.0.0",
                           "requiresPairedUpgrade":  false
                       },
-    "releaseNotes":  "FlexDisplay v1.8.1 delivers the exact Version 1 Fluent Glass Light Dashboard arrangement (Row 1 Wireless \u0026 Pairing PIN with Copy + Display Modes 4-tile grid, Row 2 Operating Mode pills, Row 3 Dual Webcams \u0026 Live Connected Device cards, Row 4 6-theme wave-tile selector bar, plus scrollable network/driver/stream details), Version 2 final logo across all app/setup icons, Poppins SemiBold two-tone wordmark, Segoe UI Variable typography, and all 6 live themes."
+    "releaseNotes":  "FlexDisplay v1.8.2 updates the Android tablet/mobile viewer with a transparent frameless compact right-side overlay panel, an interactive green-ON/red-OFF panel toggle switch, and a larger high-contrast triple-layer remote mouse cursor visible on light, dark, and busy desktop backgrounds while preserving all display, camera, audio, and Host features."
 }
