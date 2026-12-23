@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "appId":  "com.jcm.flexdisplay",
+    "version":  "1.8.3",
+    "sequence":  39,
+    "channel":  "stable",
+    "releaseDateUtc":  "2026-12-23T09:15:46Z",
+    "expiresAtUtc":  "2027-12-23T09:15:46Z",
+    "keyId":  "fxd-upd-2026-v1",
+    "windows":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.3/FlexDisplay-Setup.exe",
+                    "sha256":  "11A625E53A6B87D9CC9C19C81FC3EE91A6047791572DBA60999A6D5762171DE8",
+                    "sizeBytes":  153372538,
+                    "buildNumber":  160,
+                    "minOsVersion":  "10.0.17763.0",
+                    "architectures":  [
+                                          "x64"
+                                      ],
+                    "authenticodeSigned":  false,
+                    "expectedPublisherThumbprint":  null
+                },
+    "android":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.3/FlexDisplay.apk",
+                    "sha256":  "9F31A1E2DD66574D6DA13D89AC570DDEBAF5E90515B1F19248EC8548205A4C53",
+                    "sizeBytes":  4147582,
+                    "packageId":  "com.jcm.flexdisplay",
+                    "versionCode":  39,
+                    "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
+                    "minSdk":  24,
+                    "architectures":  [
+                                          "arm64-v8a",
+                                          "armeabi-v7a",
+                                          "x86_64"
+                                      ]
+                },
+    "compatibility":  {
+                          "protocolVersion":  2,
+                          "minCompatibleHostVersion":  "1.0.0",
+                          "minCompatibleClientVersion":  "1.0.0",
+                          "requiresPairedUpgrade":  false
+                      },
+    "releaseNotes":  "FlexDisplay v1.8.3 restructures the Windows Desktop UI (Dashboard without Operating Mode/Network/Driver clutter, Sidebar with Dashboard/Control Center/Settings/About, Settings with General|Update tabs housing Network, Driver, and Devices \u0026 Multi-Monitor plus theme sync, Control Center with Display|Camera|Audio sub-tabs, per-camera conditional Virtual Camera switches, vertically stacked camera sections with orientation-adaptive previews and real NV12 lighting/colour sliders) and fixes the ~1-second Android tablet overlay FPS jump/ghosting."
+}
