@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "appId":  "com.jcm.flexdisplay",
+    "version":  "1.8.5",
+    "sequence":  41,
+    "channel":  "stable",
+    "releaseDateUtc":  "2026-12-23T11:57:11Z",
+    "expiresAtUtc":  "2027-12-23T11:57:11Z",
+    "keyId":  "fxd-upd-2026-v1",
+    "windows":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.5/FlexDisplay-Setup.exe",
+                    "sha256":  "F25FEC4790E6D0E4625698AF33050C02A011C001101BED8FF10840A5B1F7F5CF",
+                    "sizeBytes":  153380730,
+                    "buildNumber":  162,
+                    "minOsVersion":  "10.0.17763.0",
+                    "architectures":  [
+                                          "x64"
+                                      ],
+                    "authenticodeSigned":  false,
+                    "expectedPublisherThumbprint":  null
+                },
+    "android":  {
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.8.5/FlexDisplay.apk",
+                    "sha256":  "1117E94F7F1838FC7FA35FD705B2C8E8C2169245B363245CDD3447CCC324F99A",
+                    "sizeBytes":  4148901,
+                    "packageId":  "com.jcm.flexdisplay",
+                    "versionCode":  41,
+                    "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
+                    "minSdk":  24,
+                    "architectures":  [
+                                          "arm64-v8a",
+                                          "armeabi-v7a",
+                                          "x86_64"
+                                      ]
+                },
+    "compatibility":  {
+                          "protocolVersion":  2,
+                          "minCompatibleHostVersion":  "1.0.0",
+                          "minCompatibleClientVersion":  "1.0.0",
+                          "requiresPairedUpgrade":  false
+                      },
+    "releaseNotes":  "FlexDisplay v1.8.5 delivers three targeted owner-reported fixes: (1) Automatic LAN connection for previously paired/trusted devices via UDP/mDNS discovery and TrustedAutoConnectPolicy (unknown devices still require PIN pairing, preserved across Require PIN / New PIN / Clear Trusted and host restarts); (2) Independent Camera Horizontal Flip and Vertical Flip mirror controls applying simultaneously to live Preview and Virtual Camera output with zero aspect distortion or rotation; and (3) Shared DisplayModeTileButton Content-based icons so Control Center \u003e Display Modes match Dashboard Display Modes identically."
+}

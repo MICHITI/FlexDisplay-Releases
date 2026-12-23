@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "keyId": "fxd-upd-2026-v1",
+  "algorithm": "Ed25519",
+  "manifestSha256": "B89ADFBA0035CFAC91FB1A949B39B24DE55587935A0BDB36431C9AE1A0784159",
+  "signedAtUtc": "2026-12-23T11:57:13.1919653Z",
+  "signatureBase64": "xBAGo4mHtFBUJnM9MYnm87VBtBylMRE1scNfL7aXEIrI1oBhH2rFMpc80Sg\u002BvpmLPkPEjJKefCLLhI\u002BwcW4CCQ=="
+}
