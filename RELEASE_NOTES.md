@@ -1,17 +1,19 @@
-# FlexDisplay v1.8.3 Release Notes
+# FlexDisplay v1.8.4 Release Notes
 
 **Release Date:** 2026-12-23  
-**Versions:** Windows Host `v1.8.3` (`Build 160`) • Android APK `v1.8.3` (`versionCode 39`)  
+**Versions:** Windows Host `v1.8.4` (`Build 161`) • Android APK `v1.8.4` (`versionCode 40`)  
 **Official Website:** [`https://michiti.github.io/FlexDisplay-Releases/`](https://michiti.github.io/FlexDisplay-Releases/)
 
-## Highlights in v1.8.3
-- **Desktop Restructure & Sidebar Cleanup:**
-  - Sidebar updated to **Dashboard**, **Control Center**, **Settings**, and **About** (with official Version 2 logo in header, sidebar, About tab, and app icons).
-  - **Dashboard** matches exact Version 1 row arrangement (`Wireless Connection & Pairing` + `Display Modes`, `Dual Webcams` + `Connected Device`, and bottom `Themes` 6-tile bar) without Operating Mode, Network, or Driver cards.
-  - **Settings** organized into **General | Update** tabs, with **Network**, **Driver**, **Devices & Multi-Monitor**, and synced theme indicator inside **Settings > Update**.
-- **Control Center (`Display` | `Camera` | `Audio`):**
-  - **Display Tab:** Clean 3-card layout (`Modes`, `Monitor & Stream`, `Input & Interaction`), Operating Mode removed.
-  - **Camera Tab:** Top summary box showing total available cameras, independent per-camera ON/OFF switches, conditional per-camera **Virtual Camera** ON/OFF switches (visible only when that camera is ON), vertically stacked per-camera sections with aspect-adaptive previews (landscape/portrait), Resolution/Orientation/Quality controls, and real live **Lighting & Colour** NV12 adjustments (Brightness, Contrast, Hue, Saturation, Sharpness, Gamma, White Balance, Backlight Compensation; unsupported PowerLine Frequency marked unavailable).
-  - **Audio Tab:** Simplified to existing Speaker ON/OFF control (speaker routing untouched).
-- **Android Tablet Viewer Fix:**
-  - Eliminated the ~1-second FPS label jump/ghosting by enforcing a single unified format (`FPS: %d (%.1f live)`), a fixed single-line height (`15dp`) on `fpsSectionLabel`, and in-place text updates without lower-panel rebuilds, while preserving the transparent `244dp` frameless panel, green/red ON/OFF switch, and high-contrast remote cursor.
+## Highlights in v1.8.4
+- **Header, Sidebar & Window Sizing:**
+  - Compact blue WiFi + live Pairing PIN pill placed beside `FlexDisplay` in the header (removing the old Dashboard Wireless Connection card).
+  - Replaced `"Check for Updates"` and `"CONNECTED"`/`"LISTENING ON LAN"` header text with round update-icon and round green/red connection indicator buttons.
+  - Added live **Connected Devices** list in the left sidebar showing connected devices with green checkmarks and one-click disconnect buttons.
+  - Responsive layout supporting both maximized displays without card squeezing and restored minimum window sizes (`820×560`) with page scrolling so bottom controls are never clipped.
+- **Control Center (`Display` | `Camera` | `Audio`) & Settings Sync:**
+  - **Display Tab:** **Monitor & Stream** at top with live desktop wallpaper monitor tiles (`DesktopWallpaperHelper`) + Resolution, Frame Rate, and Codec dropdowns; matching **Modes** 4-tile bar in middle; **Input & Interaction** in side-by-side boxes at bottom; manual Rotation controls removed.
+  - **Camera Tab:** Defaulted FPS to **Auto** (dynamic & Ultra pacing up to 60 FPS, keeping High Res active) and unlocked direct **60 FPS** selection; replaced Flip/Rotation buttons with simultaneous **Horizontal** (landscape) & **Vertical** (portrait) orientation buttons driving both Live Preview and Virtual Camera output; completed all 11 **Lighting & Colour** controls including live **Gain** and **Color Enable**.
+  - **Audio Tab:** Added **Screen-Placement Audio Routing** switch (`AudioPlacementRoutingSwitch`) isolating audio from applications placed on the Tablet extended monitor to the Tablet Speaker while keeping PC monitor applications on the PC speaker.
+  - **Settings > General:** Added bidirectional theme selector synchronized with Dashboard **Themes** and **Settings > Update**.
+- **Single-File Windows Setup & GitHub Automation:**
+  - Signed single-file `FlexDisplay-Setup.exe` (Version 2 icon, Desktop & Start Menu shortcuts) + signed Android APK (`v1.8.4`, `versionCode 40`).
