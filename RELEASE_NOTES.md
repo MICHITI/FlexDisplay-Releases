@@ -1,8 +1,17 @@
-# FlexDisplay v1.9.2 Release Notes
+# FlexDisplay v1.10.0 Release Notes
 
 **Release Date:** 2026-12-24  
-**Versions:** Windows Host `v1.9.2` (`Build 165`) • Android APK `v1.9.2` (`versionCode 44`)  
+**Versions:** Windows Host `v1.10.0` (`Build 166`) • Android APK `v1.10.0` (`versionCode 45`)  
 **Official Website:** [`https://michiti.github.io/FlexDisplay-Releases/`](https://michiti.github.io/FlexDisplay-Releases/)
+
+## Highlights in v1.10.0
+- **Windows Start-in-Tray & Single-Instance Mode:**
+  - Starts directly in the system tray (`FlexDisplay - Running in background`) with zero taskbar button and zero window flash.
+  - Closing the main window hides it cleanly to the tray without interrupting active sessions; use **Open FlexDisplay** (or double-click the tray icon) to reopen and **Exit** in the tray menu to quit. Single-instance coordination prevents duplicate processes and duplicate tray icons.
+- **Android Mini-Screen Viewer (Picture-in-Picture):**
+  - Automatically enters a small floating PiP window when pressing Home, Recents, or opening other apps (with **Auto Mini: ON/OFF** and **Mini Screen** buttons in the tablet panel), keeping the live desktop stream running while the rest of the Android device remains usable, plus a PiP Speaker toggle and Settings permission guidance when disabled.
+- **Connected-State Host Freeze Fix & Simple Speaker ON/OFF Audio Revert:**
+  - Preserves all v1.9.2 connected-state responsiveness fixes (`<1 ms` steady-state snapshot updates, non-blocking disconnect/close, Mirror mouse-hook Host window exemption) and the clean simple `Speaker ON/OFF` Audio tab.
 
 ## Highlights in v1.9.2
 - **Connected-State Desktop Host Responsiveness Fix:**
