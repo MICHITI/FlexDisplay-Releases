@@ -6,15 +6,15 @@
 
 <p align="center">
   <strong>Extend Your Screen. Expand Your Workspace.</strong><br />
-  Current Version: <strong>v1.9.1</strong> • Windows 10/11 (x64) &amp; Universal Android (Mobile, Tablet, Android TV, Google TV)
+  Current Version: <strong>v1.9.2</strong> • Windows 10/11 (x64) &amp; Universal Android (Mobile, Tablet, Android TV, Google TV)
 </p>
 
 ---
 
 ## Download Installers
 
-- **Download for Windows:** [FlexDisplay-Setup.exe](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.9.1/FlexDisplay-Setup.exe)
-- **Download for Android:** [FlexDisplay.apk](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.9.1/FlexDisplay.apk)
+- **Download for Windows:** [FlexDisplay-Setup.exe](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.9.2/FlexDisplay-Setup.exe)
+- **Download for Android:** [FlexDisplay.apk](https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.9.2/FlexDisplay.apk)
 
 ---
 

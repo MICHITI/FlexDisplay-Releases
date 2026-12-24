@@ -1,8 +1,16 @@
-# FlexDisplay v1.9.1 Release Notes
+# FlexDisplay v1.9.2 Release Notes
 
-**Release Date:** 2026-12-23  
-**Versions:** Windows Host `v1.9.1` (`Build 164`) • Android APK `v1.9.1` (`versionCode 43`)  
+**Release Date:** 2026-12-24  
+**Versions:** Windows Host `v1.9.2` (`Build 165`) • Android APK `v1.9.2` (`versionCode 44`)  
 **Official Website:** [`https://michiti.github.io/FlexDisplay-Releases/`](https://michiti.github.io/FlexDisplay-Releases/)
+
+## Highlights in v1.9.2
+- **Connected-State Desktop Host Responsiveness Fix:**
+  - Removed 1+ second UI-thread freezes caused by repeated display enumeration, `.comhost.dll`/registry probing, and redundant UI rebuilds during active connections (`UpdateSnapshotUi` connected steady-state reduced from ~1,011–1,431 ms to <1 ms).
+  - Moved `Disconnect`, `DisconnectAll`, and application exit (`Close` / tray quit) teardown off the WPF UI thread so the window responds and closes immediately even while streaming.
+  - Prevented `MouseHookInterceptor` from intercepting mouse clicks over FlexDisplay Host's own window in Mirror mode.
+- **Audio Reverted to Simple Speaker ON/OFF:**
+  - Removed per-app routing, `Auto Follow-the-App`, manual pins, connected audio device listing/classification, and the Audio Diagnostic Trail. `Control Center → Audio` now presents only the simple **Speaker ON/OFF** toggle backed by standard WASAPI endpoint loopback, and cleans up any leftover per-session mute journal on startup.
 
 ## Highlights in v1.9.1
 - **Sole-Connected-Device & Live Speaker Switching Audio Fix (`Control Center → Audio`):**
