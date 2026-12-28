@@ -1,17 +1,17 @@
 {
     "schemaVersion":  1,
     "appId":  "com.jcm.flexdisplay",
-    "version":  "1.10.0",
-    "sequence":  45,
+    "version":  "1.10.1",
+    "sequence":  46,
     "channel":  "stable",
-    "releaseDateUtc":  "2026-12-24T07:20:01Z",
-    "expiresAtUtc":  "2027-12-24T07:20:01Z",
+    "releaseDateUtc":  "2026-12-28T04:55:17Z",
+    "expiresAtUtc":  "2027-12-28T04:55:17Z",
     "keyId":  "fxd-upd-2026-v1",
     "windows":  {
-                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.10.0/FlexDisplay-Setup.exe",
-                    "sha256":  "66CBEF3802CD706B1BF20CB29447B56707313AF50AD30AD4D7C1799EA5CBCA9E",
-                    "sizeBytes":  153387910,
-                    "buildNumber":  166,
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.10.1/FlexDisplay-Setup.exe",
+                    "sha256":  "DD0C30C5E605F2AC180EBF0EAC3E940C773035FB2B062E5F8B49FD5117D2B276",
+                    "sizeBytes":  153388422,
+                    "buildNumber":  167,
                     "minOsVersion":  "10.0.17763.0",
                     "architectures":  [
                                           "x64"
@@ -20,11 +20,11 @@
                     "expectedPublisherThumbprint":  null
                 },
     "android":  {
-                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.10.0/FlexDisplay.apk",
-                    "sha256":  "22E1D506DEE6153E7F1EF12A364D6E952C1885DADA15010D6CD8E26DC0DFA24B",
-                    "sizeBytes":  4153886,
+                    "downloadUrl":  "https://github.com/MICHITI/FlexDisplay-Releases/releases/download/v1.10.1/FlexDisplay.apk",
+                    "sha256":  "BE3DF2CE10DE2E5100A092362FE1D8D09C8B9B821FC2B46A97BA81B24954D643",
+                    "sizeBytes":  4155480,
                     "packageId":  "com.jcm.flexdisplay",
-                    "versionCode":  45,
+                    "versionCode":  46,
                     "signingCertSha256":  "E4:4E:00:AB:19:AF:55:1B:68:F1:A8:B9:F0:34:3F:25:2F:AA:C5:32:A3:75:F7:43:2C:C5:CB:5E:F0:2B:91:10",
                     "minSdk":  24,
                     "architectures":  [
@@ -39,5 +39,5 @@
                           "minCompatibleClientVersion":  "1.0.0",
                           "requiresPairedUpgrade":  false
                       },
-    "releaseNotes":  "FlexDisplay v1.10.0 eliminates connected-state Desktop Host UI freezes and blocking disconnects, reverts Control Center Audio to simple Speaker ON/OFF, introduces universal Start-in-Tray \u0026 single-instance mode on Windows Host, and adds Android Picture-in-Picture Mini-Screen viewer mode."
+    "releaseNotes":  "FlexDisplay v1.10.1 fixes pairing token persistence across disconnects (no repeated PIN prompts after pairing) and repairs same-network trusted auto-connect (dynamic host broadcasts, bound-socket unicast/broadcast probing, mDNS machineId preservation, and background-resume auto-connect reset)."
 }

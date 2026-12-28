@@ -1,8 +1,12 @@
-# FlexDisplay v1.10.0 Release Notes
+# FlexDisplay v1.10.1 Release Notes
 
-**Release Date:** 2026-12-24  
-**Versions:** Windows Host `v1.10.0` (`Build 166`) • Android APK `v1.10.0` (`versionCode 45`)  
+**Release Date:** 2026-12-28  
+**Versions:** Windows Host `v1.10.1` (`Build 167`) • Android APK `v1.10.1` (`versionCode 46`)  
 **Official Website:** [`https://michiti.github.io/FlexDisplay-Releases/`](https://michiti.github.io/FlexDisplay-Releases/)
+
+## Highlights in v1.10.1
+- **No Repeated PIN Prompt After Disconnect:** Keeps the paired device token stable across reconnects, returns `HostMachineId` in `AuthResultResponse`, and writes tokens synchronously (`SecureTokenStore`) across both IP and `MachineId`.
+- **Reliable Same-Network Auto-Connect:** Refreshes Host UDP broadcast endpoints dynamically after Windows boot/Wi-Fi changes, sends Android active UDP discovery probes from the bound socket (`52709`) including direct unicast to the last known PC IP, preserves `MachineId` across mDNS/manual connect, and re-arms auto-connect on background resume or host return.
 
 ## Highlights in v1.10.0
 - **Windows Start-in-Tray & Single-Instance Mode:**
